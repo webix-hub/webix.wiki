@@ -10,7 +10,7 @@ Webix CRM is an online CRM system that is intended for an efficient work with co
 As a result, Webix CRM gets company’s customer relationships with customers to a higher level.
 Moreover, this tool allows recording all contact-related activities (correspondence, phone calls,meetings, etc.) and access them anytime and anywhere from all types of devices.
 
-![Webix CRM](http://imgur.com/VXbzKBb)
+![webix crm](http://i.imgur.com/VXbzKBb.png)
 
 Learn more about Webix CRM cool [Manage Your Customers with Webix CRM](http://webix.com/blog/manage-your-customers-with-webix-crm/)
 
