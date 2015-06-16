@@ -1,4 +1,4 @@
-Check the list of apps that were built by using Webix UI library. In case you would like to place your app here, you can add it either yourself or send a mail to vlindorenko@xbsoftware.com. Please, note that you may list both public and private apps.
+Check the list of apps that were built by using Webix UI library. In case you would like to place your app here, you can add it either yourself or send a mail with your project description to vlindorenko@xbsoftware.com. Please, note that you may list both public and private apps.
 
 
 # Apps
