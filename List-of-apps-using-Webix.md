@@ -34,8 +34,6 @@ Its client side was developed by using Webix and dhtmlxGantt.
 
 With this Firefox OS app, you can give a name to your list and then edit it if you wish. There’s also a possibility to select items from the ready-made list of products or add your own items.
 
-Furthermore, it has such inbuilt functions as auto suggest and favourite list.
-
 ![](http://webix.com/wp-content/uploads/2014/10/51_1.png)
 
 Read more about this [Firefox OS](http://webix.com/blog/the-first-mobile-app-built-with-webix-for-firefox-os/) app
