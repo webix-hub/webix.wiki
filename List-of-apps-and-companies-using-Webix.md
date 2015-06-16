@@ -3,16 +3,16 @@ Check the list of apps that were built by using Webix UI library. In case you wo
 
 # Apps
 
-## [WebixCRM](http://webixcrm.com)
+## [Webix CRM](http://webixcrm.com)
 
-Webix CRM is an online CRM system that is intended for an efficient work with company customers. Thanks to its easy-to-use interface, it is possible to organize and manage all the connections as well as organize a team in one place with ease.
+[Webix CRM](http://webixcrm.com) is an online CRM system that is intended for an efficient work with company customers. Thanks to its easy-to-use interface, it is possible to organize and manage all the connections as well as organize a team in one place with ease.
 
 As a result, Webix CRM gets company’s customer relationships with customers to a higher level.
 Moreover, this tool allows recording all contact-related activities (correspondence, phone calls,meetings, etc.) and access them anytime and anywhere from all types of devices.
 
 ![](http://webix.com/wp-content/uploads/2015/03/Screenshot_7-n.png)
 
-Learn more about Webix CRM cool [Manage Your Customers with Webix CRM](http://webix.com/blog/manage-your-customers-with-webix-crm/)
+[Learn more about Webix CRM](http://webix.com/blog/manage-your-customers-with-webix-crm/)
 
 
 ## GanttPRO
@@ -25,7 +25,7 @@ Its client side was developed by using Webix and dhtmlxGantt.
 
 ![](http://webix.com/wp-content/uploads/2015/04/gantt-for-xb-8-new-2.jpg)
 
-[http://webix.com/blog/use-case-of-webix-ui-gantt-pro/](Read more about Gantt PRO)
+[Read more about GanttPRO](http://webix.com/blog/use-case-of-webix-ui-gantt-pro/)
 
 
 ## [Firefox OS App "Don't Forget"](http://webix.com/firefox/)”
