@@ -25,10 +25,10 @@ Its client side was developed by using Webix and dhtmlxGantt.
 
 ![](http://webix.com/wp-content/uploads/2015/04/gantt-for-xb-8-new-2.jpg)
 
-[http://webix.com/blog/use-case-of-webix-ui-gantt-pro/](Use case of Webix UI - Gantt PRO)
+[http://webix.com/blog/use-case-of-webix-ui-gantt-pro/](Read more about Gantt PRO)
 
 
-## [Develop Firefox OS Apps With the Webix Library](http://webix.com/firefox/)”
+## [Firefox OS App "Don't Forget"](http://webix.com/firefox/)”
 
 “[Firefox OS App "Don't Forget"](https://marketplace.firefox.com/app/dont-forget)” is a handy grocery list app that significantly simplifies shopping and prevents from forgetting some product items to buy. It allows creating and manage your own shopping lists.
 
@@ -38,4 +38,4 @@ Furthermore, it has such inbuilt functions as auto suggest and favourite list.
 
 ![](http://webix.com/wp-content/uploads/2014/10/51_1.png)
 
-Read more about "[The First Mobile App Built with Webix for Firefox OS](http://webix.com/blog/the-first-mobile-app-built-with-webix-for-firefox-os/)" app
+Read more about "[Firefox OS](http://webix.com/blog/the-first-mobile-app-built-with-webix-for-firefox-os/)" app
