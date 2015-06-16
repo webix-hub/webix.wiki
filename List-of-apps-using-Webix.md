@@ -47,4 +47,4 @@ With this Firefox OS app, you can give a name to your list and then edit it if y
 
 ![](http://webix.com/wp-content/uploads/2014/10/51_1.png)
 
-[Read more about this Firefox OS app](http://webix.com/blog/the-first-mobile-app-built-with-webix-for-firefox-os/) app
+[Read more about this Firefox OS app](http://webix.com/blog/the-first-mobile-app-built-with-webix-for-firefox-os/) 
