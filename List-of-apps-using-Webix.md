@@ -27,6 +27,17 @@ Its client side was developed by using Webix and dhtmlxGantt.
 
 [Read more about GanttPRO](http://webix.com/blog/use-case-of-webix-ui-gantt-pro/)
 
+## [XB Staff Manager](http://xbsoftware.com/products/xb-staff-manager/)
+
+XB Staff Manager is an easily customizable personnel and resource management system. It allows bosses to have a quick access to employee's personal info as well as control business projects and tasks. 
+
+With this app, you may have a remote access to staff data from anywhere and track their involvement into business processes.
+
+Managers can configure the system interface in accordance with company reuquirements.
+
+![Staff Manager](http://xbsoftware.com/wp-content/uploads/2014/04/st-m.png)
+
+[Learn more about this useful tool](http://xbsoftware.com/blog/staff-resource-management-system-you-need/)
 
 ## [Firefox OS App "Don't Forget"](http://webix.com/firefox/)
 
