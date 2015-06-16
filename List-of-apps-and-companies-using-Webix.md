@@ -25,9 +25,8 @@ Its client side was developed by using Webix and dhtmlxGantt.
 
 ![](http://webix.com/wp-content/uploads/2015/04/gantt-for-xb-8-new-2.jpg)
 
-Read more about GanttPRO
+[http://webix.com/blog/use-case-of-webix-ui-gantt-pro/](Use case of Webix UI - Gantt PRO)
 
-PICTURES
 
 ## [Develop Firefox OS Apps With the Webix Library](http://webix.com/firefox/)”
 
@@ -40,5 +39,3 @@ Furthermore, it has such inbuilt functions as auto suggest and favourite list.
 ![](http://webix.com/wp-content/uploads/2014/10/51_1.png)
 
 Read more about "[The First Mobile App Built with Webix for Firefox OS](http://webix.com/blog/the-first-mobile-app-built-with-webix-for-firefox-os/)" app
-
-PICTURES
