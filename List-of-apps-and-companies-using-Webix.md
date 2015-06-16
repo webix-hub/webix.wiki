@@ -12,7 +12,7 @@ Moreover, this tool allows recording all contact-related activities (corresponde
 
 ![](http://webix.com/wp-content/uploads/2015/03/Screenshot_7-n.png)
 
-[Learn more about Webix CRM](http://webix.com/blog/manage-your-customers-with-webix-crm/)
+[Find a detailed info about Webix CRM](http://webix.com/blog/manage-your-customers-with-webix-crm/)
 
 
 ## GanttPRO
@@ -30,7 +30,7 @@ Its client side was developed by using Webix and dhtmlxGantt.
 
 ## [Firefox OS App "Don't Forget"](http://webix.com/firefox/)”
 
-“[Firefox OS App "Don't Forget"](https://marketplace.firefox.com/app/dont-forget)” is a handy grocery list app that significantly simplifies shopping and prevents from forgetting some product items to buy. It allows creating and manage your own shopping lists.
+["Don't Forget"](https://marketplace.firefox.com/app/dont-forget) is a handy grocery list app that significantly simplifies shopping and prevents from forgetting some product items to buy. It allows creating and manage your own shopping lists.
 
 With this Firefox OS app, you can give a name to your list and then edit it if you wish. There’s also a possibility to select items from the ready-made list of products or add your own items.
 
@@ -38,4 +38,4 @@ Furthermore, it has such inbuilt functions as auto suggest and favourite list.
 
 ![](http://webix.com/wp-content/uploads/2014/10/51_1.png)
 
-Read more about "[Firefox OS](http://webix.com/blog/the-first-mobile-app-built-with-webix-for-firefox-os/)" app
+Read more about this [Firefox OS](http://webix.com/blog/the-first-mobile-app-built-with-webix-for-firefox-os/) app
