@@ -15,7 +15,7 @@ Moreover, this tool allows recording all contact-related activities (corresponde
 [Find a detailed info about Webix CRM](http://webix.com/blog/manage-your-customers-with-webix-crm/)
 
 
-## GanttPRO
+## [GanttPRO app](http://ganttpro.com/en/)
 
 GanttPRO is a handy gantt chart for scheduling projects, assigning tasks to project participants and arranging them by priority. Thus, it improves the cooperation between the members of any team,  which allows them to meet deadlines. 
 
@@ -28,7 +28,7 @@ Its client side was developed by using Webix and dhtmlxGantt.
 [Read more about GanttPRO](http://webix.com/blog/use-case-of-webix-ui-gantt-pro/)
 
 
-## [Firefox OS App "Don't Forget"](http://webix.com/firefox/)”
+## [Firefox OS App "Don't Forget"](http://webix.com/firefox/)
 
 ["Don't Forget"](https://marketplace.firefox.com/app/dont-forget) is a handy grocery list app that significantly simplifies shopping and prevents from forgetting some product items to buy. It allows creating and manage your own shopping lists.
 
