@@ -35,7 +35,7 @@ With this app, you may have a remote access to staff data from anywhere and trac
 
 Managers can configure the system interface in accordance with company reuquirements.
 
-![Staff Manager](http://xbsoftware.com/wp-content/uploads/2014/04/st-m.png)
+![XB Staff Manager](http://xbsoftware.com/wp-content/uploads/2014/04/4-staff-manager.jpg)
 
 [Learn more about this useful tool](http://xbsoftware.com/blog/staff-resource-management-system-you-need/)
 
