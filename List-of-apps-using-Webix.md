@@ -3,9 +3,9 @@ Check the list of apps that were built by using Webix UI library. In case you wo
 
 # Apps
 
-## [Webix CRM](http://webixcrm.com)
+## Webix CRM (Discontinued)
 
-[Webix CRM](http://webixcrm.com) is an online CRM system that is intended for an efficient work with company customers. Thanks to its easy-to-use interface, it is possible to organize and manage all the connections as well as organize a team in one place with ease.
+Webix CRM was an online CRM system that was intended for an efficient work with company customers. Thanks to its easy-to-use interface, it is possible to organize and manage all the connections as well as organize a team in one place with ease.
 
 As a result, Webix CRM gets company’s customer relationships with customers to a higher level.
 Moreover, this tool allows recording all contact-related activities (correspondence, phone calls,meetings, etc.) and access them anytime and anywhere from all types of devices.
